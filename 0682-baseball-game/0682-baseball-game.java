@@ -21,12 +21,10 @@ class Solution {
         }
 
         int sum = 0;
-
-        for (int score : stack) {
-            sum += score;
+            while (!stack.isEmpty()) {
+            sum += stack.pop();
         }
 
         return sum;
-    
     }
 }
