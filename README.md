@@ -346,6 +346,7 @@ Portfolio: https://vanshikayadav404.github.io/
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vanshikayadav404/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/vanshikayadav404/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/vanshikayadav404/LeetCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/vanshikayadav404/LeetCode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/vanshikayadav404/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/vanshikayadav404/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0729-my-calendar-i](https://github.com/vanshikayadav404/LeetCode/tree/master/0729-my-calendar-i) |
@@ -479,4 +480,8 @@ Portfolio: https://vanshikayadav404.github.io/
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/vanshikayadav404/LeetCode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/vanshikayadav404/LeetCode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/vanshikayadav404/LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/vanshikayadav404/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
